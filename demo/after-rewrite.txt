@@ -1,0 +1,5 @@
+AI right now is mostly machine learning under the hood. That's the part doing pattern-recognition on data, and it's the part that explains both why these systems are useful and why they fail the way they do.
+
+What works: integrating ML into things that were already structured. Document review, customer support routing, code completion. The speedup is real and people are willing to pay for it.
+
+What's still rough: when the same speed gets treated as confidence. Faster output is not better output, and the gap is where the headline failures keep happening.

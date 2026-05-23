@@ -1,0 +1,16 @@
+{
+  "name": "humanize-cli",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Pattern scanner and auto-rewriter for the humanize skill.",
+  "scripts": {
+    "analyze": "ts-node analyze.ts",
+    "transform": "ts-node transform.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+# Three tiers. Install only what you need.
+
+# Tier 1 - Zippy (always recommended, ~5MB, CPU-only)
+thinkst-zippy>=0.1.0
+
+# Tier 2 - RADAR (~500MB model on first run, CPU works but slow; GPU strongly preferred)
+# Uncomment to enable:
+# transformers>=4.30.0
+# torch>=2.0.0
+
+# Tier 3 - Binoculars (~14GB+ models on first run, GPU effectively required)
+# Install separately via:
+#   pip install git+https://github.com/ahans30/Binoculars.git
